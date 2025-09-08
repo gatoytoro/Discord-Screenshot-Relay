@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Local env & secrets
+.env
+
+# Output
+out/
+*.png
+
+# VS Code
+.vscode/
